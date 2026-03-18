@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Notificaciones</title>
+
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+  <script>
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async function(OneSignal) {
+      await OneSignal.init({
+        appId: "e5224a26-a3e1-45a8-9edd-1bbaf664dee3",
+      });
+    });
+  </script>
+</head>
+
+<body>
+  <h2>🔔 Activá las notificaciones</h2>
+  <p>Recibí novedades de Rumis GO</p>
+</body>
+</html>
